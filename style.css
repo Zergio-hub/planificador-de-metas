@@ -1,0 +1,200 @@
+/* Paleta de colores */
+:root {
+  --blanco: #ffffff;
+  --naranja: #f57c00;
+  --cafe-claro: #d7ccc8;
+  --cafe-oscuro: #4e342e;
+  --gris-suave: #f5f5f5;
+  --sombra: rgba(0, 0, 0, 0.1);
+  --borde: #ccc;
+  --fuente: 'Segoe UI', sans-serif;
+}
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente);
+  background-color: var(--gris-suave);
+  color: var(--cafe-oscuro);
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+
+/* Encabezado */
+.site-header {
+  background-color: var(--cafe-oscuro);
+  color: var(--blanco);
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px var(--sombra);
+}
+
+.title-block h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1em;
+  color: var(--cafe-claro);
+}
+
+/* Estadísticas */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.stat-item {
+  background-color: var(--cafe-claro);
+  color: var(--cafe-oscuro);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px var(--sombra);
+}
+
+.stat-item span {
+  font-size: 1.5em;
+  font-weight: bold;
+  display: block;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+/* Paneles */
+.panel {
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px var(--sombra);
+}
+
+.panel h2 {
+  color: var(--naranja);
+  margin-bottom: 15px;
+}
+
+/* Formulario */
+.meta-form input,
+.meta-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.label-small {
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 10px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* Botones */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95em;
+  transition: background-color 0.3s ease;
+}
+
+.primary {
+  background-color: var(--naranja);
+  color: var(--blanco);
+}
+
+.primary:hover {
+  background-color: #e65100;
+}
+
+.filter {
+  background-color: var(--cafe-claro);
+  color: var(--cafe-oscuro);
+}
+
+.filter.active {
+  background-color: var(--naranja);
+  color: var(--blanco);
+}
+
+/* Lista de metas */
+.lista-metas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* Panel de decoración */
+.panel-deco .decor-images {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.panel-deco img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px var(--sombra);
+}
+
+.caption {
+  font-size: 0.95em;
+  color: #555;
+  text-align: center;
+}
+
+/* Pie de página */
+.site-footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: var(--cafe-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+  box-shadow: 0 -2px 6px var(--sombra);
+}

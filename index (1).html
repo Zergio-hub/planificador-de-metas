@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planificador de Metas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="title-block">
+      <h1>Planificador de Metas</h1>
+      <p class="subtitle">Organiza tus metas semanales, mensuales y anuales</p>
+    </div>
+    <div class="stats" id="globalStats" aria-live="polite">
+      <div class="stat-item">
+        <span id="totalMetas">0</span>
+        <small>Metas</small>
+      </div>
+      <div class="stat-item">
+        <span id="completedMetas">0</span>
+        <small>Completadas</small>
+      </div>
+      <div class="stat-item">
+        <span id="avgProgress">0%</span>
+        <small>Promedio</small>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel panel-form" aria-labelledby="nueva-meta-title">
+      <h2 id="nueva-meta-title">Agregar nueva meta</h2>
+      <form id="metaForm" class="meta-form" onsubmit="return false;">
+        <input id="metaTexto" type="text" placeholder="Describe tu meta..." aria-label="Texto de la meta" />
+        <select id="metaTipo" aria-label="Tipo de meta">
+          <option value="Semanal">Semanal</option>
+          <option value="Mensual">Mensual</option>
+          <option value="Anual">Anual</option>
+        </select>
+
+        <div class="row">
+          <input id="metaInitialProgress" type="number" min="0" max="100" value="0" aria-label="Progreso inicial (%)" />
+          <button id="btnAdd" class="btn primary">Agregar</button>
+        </div>
+
+        <label class="label-small">Filtrar vistas:</label>
+        <div class="filters">
+          <button class="btn filter active" data-filter="All">Todas</button>
+          <button class="btn filter" data-filter="Semanal">Semanal</button>
+          <button class="btn filter" data-filter="Mensual">Mensual</button>
+          <button class="btn filter" data-filter="Anual">Anual</button>
+        </div>
+      </form>
+    </section>
+    <section class="panel panel-list">
+      <h2>Metas</h2>
+      <div id="listaMetas" class="lista-metas" role="list">
+      </div>
+      <div id="emptyHint" class="empty">Aún no tienes metas. Agrega una arriba ☕</div>
+    </section>
+    <aside class="panel panel-deco" aria-labelledby="inspiracion-title">
+      <h2 id="inspiracion-title">Inspiración</h2>
+      <div class="decor-images">
+        <img src="IMG.1.jpg" alt="Decoración 1 (reemplaza la ruta)" />
+        <img src="IMG2.jpg" alt="Decoración 2 (reemplaza la ruta)" />
+         <img src="IMG3.jpg" alt="Decoración 3 (reemplaza la ruta)" />
+          <img src="IMG4.jpg" alt="Decoración 4 (reemplaza la ruta)" />
+      </div>
+      <p class="caption">Espacio para imágenes decorativas o frases motivadoras.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <small>hecho por Sergio Martinez</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
